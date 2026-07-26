@@ -25,7 +25,7 @@ Wool prayer rope
 
 # Upgrade
 Netherite upgrade sucks
-![Netherite upgrade](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/items/upgrades/netherite.png)
+![Netherite upgrade](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/upgrades/netherite.png)
 
 Void upgrade
-![Void upgrade](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/items/upgrades/void.png)
+![Void upgrade](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/upgrades/void.png)
