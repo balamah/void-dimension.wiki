@@ -22,3 +22,10 @@ Wooden prayer rope
 
 Wool prayer rope
 ![wool-prayer-rope](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/prayer-items/wool-prayer-rope.png)
+
+# Upgrade
+Netherite upgrade sucks
+![Netherite upgrade](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/items/upgrades/netherite.png)
+
+Void upgrade
+![Void upgrade](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/items/upgrades/void.png)
