@@ -29,6 +29,8 @@ Hollowed beast
 Worm of corruption
 ![worm-of-corruption](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/entities/worm-of-corruption.png)
 
+Corrupted player appears when a player dies from corruption, his name is copied and his skin cries with blood. Also gets all the equipment from the dead player. Sometimes a corrupted player may spawn in the void forest
+
 ## Bosses
 Corrupted warrior. Abides in warrior_fortress
 ![corrupted-warrior.png](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/entities/bosses/corrupted-warrior.png)
