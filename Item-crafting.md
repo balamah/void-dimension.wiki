@@ -6,7 +6,7 @@ Void flower
 ![Void flower](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/items/void-flower.png)
 
 # Prayer items
-These items are used to protect from the corruption. Use mouse 2 to pray. You can't pray more than 3 times per hour
+These items give effect "divine protection", which counters effect "corruption". Use mouse 2 to pray. You can't pray more than 3 times per hour
 
 Latin cross
 ![Latin cross](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/prayer-items/latin-cross.png)
