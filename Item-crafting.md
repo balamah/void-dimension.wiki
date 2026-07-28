@@ -18,7 +18,7 @@ Skull prayer rope
 ![skull-prayer-rope](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/prayer-items/skull-prayer-rope.png)
 
 Wooden prayer rope
-![wooden-prayer-rope](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/prayer-items/wooden-prayer-rope.png)
+![wooden-prayer-rope](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/prayer-items/wood-prayer-rope.png)
 
 Wool prayer rope
 ![wool-prayer-rope](https://raw.githubusercontent.com/balamah/void-dimension/update/1.0.6/images/wiki/crafting/prayer-items/wool-prayer-rope.png)
